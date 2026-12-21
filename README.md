@@ -43,12 +43,10 @@ Aplikasi *mobile* ringan berbasis **Flutter** untuk membantu mencatat, memantau,
 
 ### Hasil Build di Perangkat (Redmi Note 8 — Android 9)
 
-> *Unggah screenshot asli dari HP ke folder `screenshots/app/` lalu aktifkan baris di bawah ini.*
-
-- `screenshots/app/dashboard_app.png` — Dashboard & progres harian
-- `screenshots/app/detail_sholat_app.png` — Form detail sholat wajib
-- `screenshots/app/sunnah_app.png` — Checklist amalan sunnah
-- `screenshots/app/statistik_app.png` — Rekap & riwayat lokal
+- screenshots/app/dashboard_app.jpg — Dashboard & progres harian
+- screenshots/app/detail_sholat_app.jpg — Form detail sholat wajib
+- screenshots/app/sunnah_app.jpg — Checklist amalan sunnah
+- screenshots/app/statistik_app.jpg — Rekap & riwayat lokal
 
 ---
 
@@ -67,10 +65,20 @@ Aplikasi *mobile* ringan berbasis **Flutter** untuk membantu mencatat, memantau,
 
 ---
 
+## 👤 Pengembang
+
+- **Nama: Syahara Bintang Fiisura**
+- **Repositori: github.com/syaharabf/Project-Pemrograman-Bergerak**
+
+---
+
 ## 🚀 Cara Menjalankan
 
 ```bash
 git clone [https://github.com/syaharabf/Project-Pemrograman-Bergerak.git](https://github.com/syaharabf/Project-Pemrograman-Bergerak.git)
 cd Project-Pemrograman-Bergerak
 flutter pub get
-flutter run
+flutter run 
+
+
+
