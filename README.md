@@ -55,7 +55,23 @@ Aplikasi mobile ringan berbasis **Flutter** untuk membantu mencatat, memantau, d
 ## 🚀 Cara Menjalankan
 
 1. **Clone repositori ini**
-   
-```bash
+
+   ```bash
    git clone [https://github.com/USERNAME_ANDA/sakinah-app.git](https://github.com/USERNAME_ANDA/sakinah-app.git)
    cd sakinah-app
+
+   
+2. **Ambil dependency**
+   
+   ```bash
+   flutter pub get
+
+
+3. **Jalankan pada perangkat Android**
+   
+   ```bash
+   flutter run
+
+## 📄 Dokumen Publikasi
+
+Dokumen persiapan publikasi aplikasi (Soal 2 — Bobot 20%) tersedia di:
