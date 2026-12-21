@@ -6,11 +6,11 @@
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com)
-[![Status](https://img.shields.io/badge/Status-UAS%20Project-0F766E?style=for-the-badge)](#)
+[![Course](https://img.shields.io/badge/UAS-Pemrograman%20Bergerak-0F766E?style=for-the-badge)](#)
 
-Aplikasi mobile ringan berbasis **Flutter** untuk membantu mencatat, memantau, dan mengevaluasi konsistensi ibadah harian (sholat wajib & amalan sunnah) tanpa gangguan iklan.
+Aplikasi *mobile* ringan berbasis **Flutter** untuk membantu mencatat, memantau, dan mengevaluasi konsistensi ibadah harian (sholat wajib & amalan sunnah) secara lokal tanpa gangguan iklan.
 
-[Fitur Utama](#-fitur-utama) • [Tangkapan Layar](#-tangkapan-layar) • [Cara Menjalankan](#-cara-menjalankan) • [Dokumen Publikasi](#-dokumen-publikasi)
+[Tentang Proyek](#-tentang-proyek) • [Fitur Utama](#-fitur-utama) • [UI/UX & Tangkapan Layar](#-uiux--tangkapan-layar) • [Dokumen](#-dokumen) • [Cara Menjalankan](#-cara-menjalankan)
 
 </div>
 
@@ -18,7 +18,7 @@ Aplikasi mobile ringan berbasis **Flutter** untuk membantu mencatat, memantau, d
 
 ## 📌 Tentang Proyek
 
-**Sakinah App** dikembangkan untuk memenuhi **UAS Pemrograman Bergerak (PB26)** dengan fokus pada antarmuka yang bersih, ringan, dan fungsional. Aplikasi ini memudahkan pengguna mencatat ketepatan waktu sholat, cara pelaksanaan, lokasi, hingga progres amalan sunnah harian secara lokal di perangkat.
+**Sakinah App** dikembangkan untuk memenuhi **UAS Pemrograman Bergerak (PB26)** dengan pendekatan iteratif: dimulai dari perancangan antarmuka (UI/UX) dan dokumen spesifikasi, dilanjutkan implementasi modul inti berbasis Flutter, serta penyusunan dokumen persiapan publikasi.
 
 ---
 
@@ -29,49 +29,48 @@ Aplikasi mobile ringan berbasis **Flutter** untuk membantu mencatat, memantau, d
 | **Dashboard Harian** | Menampilkan progres ibadah hari ini, jadwal sholat acuan, dan pengaturan lokasi. |
 | **Detail Sholat Wajib** | Pencatatan status (*Tepat Waktu* / *Molor*), cara (*Berjamaah* / *Sendiri*), lokasi (*Masjid* / *Rumah* / *Kampus*), opsi *Rawatib*, dan catatan singkat. |
 | **Amalan Sunnah** | *Checklist* harian untuk Tilawah Al-Qur'an, Sholat Dhuha, Sholat Rawatib, dan Puasa Sunnah. |
-| **Rekap & Riwayat** | Ringkasan capaian ibadah harian dan riwayat tersimpan secara lokal di perangkat. |
+| **Statistik & Riwayat** | Rekap harian dan riwayat tersimpan lokal di perangkat. |
 
 ---
 
-## 📱 Tangkapan Layar
+## 🎨 UI/UX & Tangkapan Layar
 
-> *Simpan tangkapan layar dari Redmi Note 8 Anda ke folder `docs/screenshots/` agar tampil rapi di sini.*
+### Rancangan Antarmuka (UI/UX)
 
-| Dashboard | Detail Sholat | Amalan Sunnah | Statistik |
-| :---: | :---: | :---: | :---: |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Detail](docs/screenshots/detail.png) | ![Sunnah](docs/screenshots/sunnah.png) | ![Statistik](docs/screenshots/statistik.png) |
+| Dashboard | Detail Amalan | Statistik |
+| :---: | :---: | :---: |
+| ![UI Dashboard](dashboard.png) | ![UI Detail Amalan](detail_amalan.png) | ![UI Statistik](statistik.png) |
+
+### Hasil Build di Perangkat (Redmi Note 8 — Android 9)
+
+> *Unggah screenshot asli dari HP ke folder `screenshots/app/` lalu aktifkan baris di bawah ini.*
+
+- `screenshots/app/dashboard_app.png` — Dashboard & progres harian
+- `screenshots/app/detail_sholat_app.png` — Form detail sholat wajib
+- `screenshots/app/sunnah_app.png` — Checklist amalan sunnah
+- `screenshots/app/statistik_app.png` — Rekap & riwayat lokal
 
 ---
 
-## 🛠️ Teknologi & Arsitektur
+## 📄 Dokumen
 
-- **Framework:** Flutter (Material 3)
-- **Bahasa:** Dart
-- **Penyimpanan Lokal:** File JSON lokal (`dart:io`) — *dirancang ringan untuk lingkungan pengembangan; rencana migrasi ke SQLite/Hive pada rilis lanjutan.*
-- **Pengujian Perangkat:** Redmi Note 8 (Android 9 / API 28)
+- **Spesifikasi Kebutuhan:** `Dokumen Spesifikasi Aplikasi Sakinah App.pdf`
+- **Persiapan Publikasi (Soal 2 — 20%):** `Dokumen Persiapan Publikasi Sakinah App.pdf`
+
+---
+
+## 🛠️ Teknologi & Catatan Implementasi
+
+- **Framework & Bahasa:** Flutter (Material 3), Dart
+- **Penyimpanan Lokal:** File JSON lokal (`dart:io`) pada *build* UAS agar ringan di lingkungan pengembangan *(rencana migrasi ke SQLite/Hive serta integrasi GPS & notifikasi lokal pada rilis lanjutan)*
+- **Perangkat Uji:** Redmi Note 8 (Android 9 / API 28)
 
 ---
 
 ## 🚀 Cara Menjalankan
 
-1. **Clone repositori ini**
-
-   ```bash
-   git clone [https://github.com/USERNAME_ANDA/sakinah-app.git](https://github.com/USERNAME_ANDA/sakinah-app.git)
-   cd sakinah-app
-
-   
-2. **Ambil dependency**
-   
-   ```bash
-   flutter pub get
-
-
-3. **Jalankan pada perangkat Android**
-   
-   ```bash
-   flutter run
-
-## 📄 Dokumen Publikasi
-
-Dokumen persiapan publikasi aplikasi (Soal 2 — Bobot 20%) tersedia di:
+```bash
+git clone [https://github.com/syaharabf/Project-Pemrograman-Bergerak.git](https://github.com/syaharabf/Project-Pemrograman-Bergerak.git)
+cd Project-Pemrograman-Bergerak
+flutter pub get
+flutter run
